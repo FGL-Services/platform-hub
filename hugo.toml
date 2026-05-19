@@ -1,0 +1,38 @@
+baseURL = "https://fgl-services.github.io/platform-hub/"
+languageCode = "en-us"
+title = "FGL-Services Engineering Hub"
+
+# TODO: wire up PaperMod theme as a Hugo Module or git submodule.
+# theme = "PaperMod"
+
+enableRobotsTXT = true
+enableGitInfo = true
+
+[params]
+  description = "Engineering hub for FGL-Services: roadmap, ADRs, services, platform."
+  author = "FGL-Services"
+
+[menu]
+  [[menu.main]]
+    name = "Services"
+    url = "/services/"
+    weight = 10
+  [[menu.main]]
+    name = "Platform"
+    url = "/platform/"
+    weight = 20
+  [[menu.main]]
+    name = "Roadmap"
+    url = "/roadmap/"
+    weight = 30
+  [[menu.main]]
+    name = "Status"
+    url = "/status/"
+    weight = 40
+  [[menu.main]]
+    name = "ADRs"
+    url = "/adr/"
+    weight = 50
+
+[markup.goldmark.renderer]
+  unsafe = true
